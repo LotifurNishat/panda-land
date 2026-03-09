@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 5px 20px;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+           
+
+        }
+        .hero{
+            
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #FEEAE9;
+
+        }   
+        .hero .left{
+            max-width: 554px;
+            gap: 8px;
+            
+        }
+        .hero button{
+            background-color: #FF3C89;
+            color: white;
+            border: solid 1px #FF3C89;
+            padding: 14px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 6px;
+
+        }
+        .category{
+            margin-top: 20px;
+        }
+        .category-list{
+            margin-top: 10px;
+            display: flex;
+            gap: 16px;
+        }
+        .category-item{
+
+            display: flex;
+            align-items: center;
+            text-align: center;
+            font-family: poppins;
+            font-size: 36px;
+            gap: 8px;
+            background-color: #FF9C35;
+            border-radius: 10px;
+            width: 359px;
+            justify-content: space-between;
+        }
+
+        .shoe-container{
+            margin-top: 20px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .shoes{
+            text-align: center;
+            max-width: 400px;
+            padding: 30px 0px;
+            border: solid 1px #A9A9A9;
+            border-radius: 10px;
+        }
+
+        .shoes h2{
+            font-size: 24px;
+            font-weight: bolder;
+        }
+        .shoes .desc{
+            font-size: 16px;
+            color: #A9A9A9;
+        }
+        .shoes .price{
+            font-size: 24px;
+            font-weight: bolder;
+        }
+
+        .shoes button{
+           
+            width: 168px;
+            padding: 12px;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .newsletter{
+            margin-top: 20px;
+            background-color: #FEEAE9;
+            text-align: center;
+            padding: 30px 0px;
+        }
+        .newsletter h2{
+            font-size: 24px;
+            font-weight: bolder;
+        }
+        .newsletter p{
+            font-size: 16px;
+            color: #A9A9A9;
+        }
+        .newsletter form{
+            margin-top: 20px;
+        }
+        .newsletter form input{
+            padding: 12px;
+            width: 300px;
+            border: solid 1px #A9A9A9;
+            
+        }
+        .newsletter form button{
+            padding: 12px 20px;
+            background: #FF4E95;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    
+    <header >
+        <img src="assets/logo.png" alt="">
+        <img src="assets/menu-bar.png" alt="">
+    </header>
+
+    <div class="hero">
+        <div class="left">
+        <h1>Mi LED TV 4A PRO 32</h1>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+        <h1>$1289</h1>
+        <button>BUY NOW</button>
+
+        </div>
+
+        <div class="right">
+        <img src="assets/hero-tv.png" alt="">
+        </div>
+        
+
+    </div>
+
+    <section class="category">
+        <h2>Categories</h2>
+        <div class="category-list">
+            <div class="category-item">
+                <span>Watch</span>
+                <img src="assets/category-watch.png" >
+            </div>
+
+            <div class="category-item" style="background-color: #FF136F;">
+                <span>Bag</span>
+                <img src="assets/category-bag.png" >
+            </div>
+
+            <div class="category-item" style="background-color: #3F07F8;">
+                <span>Shoes</span>
+                <img src="assets/category-shoe.png" >
+            </div>
+        </div>
+
+         <h2>Shoes</h2>
+
+        <div class="shoe-container">
+           
+        <div class="shoes">
+            <img src="assets/shoe-1.png" alt="">
+            <div>
+            <h2>Reebok Dart Men's Shoes</h2>
+            <p class="desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+            <p class="price">$1289</p>
+            <button>BUY NOW →</button>
+
+            </div>
+            
+
+        </div>
+        <div class="shoes">
+            <img src="assets/shoe-2.png" alt="">
+            <div>
+            <h2>Reebok Dart Men's Shoes</h2>
+            <p class="desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+            <p class="price">$1289</p>
+            <button>BUY NOW →</button>
+
+            </div>
+            
+
+        </div>
+        <div class="shoes">
+            <img src="assets/shoe-3.png" alt="">
+            <div>
+                 <h2>Reebok Dart Men's Shoes</h2>
+                 <p class="desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+                  <p class="price">$1289</p>
+                 <button>BUY NOW →</button>
+
+            </div>
+            
+
+        </div>
+
+        </div>
+
+        <h2>Bagpack</h2>
+
+        <div class="shoe-container">
+           
+        <div class="shoes">
+            <img src="assets/bag-1.png" alt="">
+            <div>
+            <h2>Reebok Dart Men's Shoes</h2>
+            <p class="desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+            <p class="price">$1289</p>
+            <button>BUY NOW →</button>
+
+            </div>
+            
+
+        </div>
+        <div class="shoes">
+            <img src="assets/bag-2.png" alt="">
+            <div>
+            <h2>Reebok Dart Men's Shoes</h2>
+            <p class="desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+            <p class="price">$1289</p>
+            <button>BUY NOW →</button>
+
+            </div>
+            
+
+        </div>
+        <div class="shoes">
+            <img src="assets/bag-3.png" alt="">
+            <div>
+                 <h2>Reebok Dart Men's Shoes</h2>
+                 <p class="desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+                  <p class="price">$1289</p>
+                 <button>BUY NOW →</button>
+
+            </div>
+            
+
+        </div>
+
+        </div>
+
+        
+            
+
+    </section>
+
+    <section class="newsletter">
+        <h2>LET'S STAY IN TOUCH</h2>
+        <p>Get updates on sales specials and more</p>
+
+        <form action="#">
+        <input type="email" placeholder="Enter your email address">
+        <button>Send</button>
+
+        </form>
+        
+
+    </section>
+
+
+
+</body>
+</html>
